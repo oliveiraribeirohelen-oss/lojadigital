@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-commerce</title>
+</head>
+<body>
+  <header>
+    <h1>Minha loja digital</h1>
+  </header> 
+
+<main>
+    <article class="produto">
+        <h2>Tênis Tech SENAI</h2>
+        <p>Preço original: R$ <span id="preco-base">200</span></p>
+        <p>Desconto de 10% aplicado!</p>
+        <hr>
+        <h3>Total: R$ <span id="preco-final">0</span></h3>
+    </article>
+</main>
+<script>
+    const precoBase = 200;
+    const desconto = 0.1;
+
+    const valorDesconto = precoBase * desconto;
+    const precoFinal = precoBase - valorDesconto;
+
+document.getElementById('preco-final').innerText = precoFinal;
+</script>
+</body>
+</html>
